@@ -3,87 +3,138 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0e19">
-  <meta name="description" content="Meet Vibe Wire: a Windows media utility for downloading, VLC-powered playback, organizing, clipping, converting and enjoying your media. Free for Windows 10 and 11.">
+  <meta name="theme-color" content="#101019">
+  <meta name="description" content="Vibe Wire is a free Windows app for downloading, playing, organizing, trimming, and converting media. Install the whole app or choose the tools you want.">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <meta property="og:title" content="Vibe Wire — Your media. All connected.">
-  <meta property="og:description" content="Download. Organize. Play. Create. A local-first media workspace for Windows. Free for Windows 10 and 11.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; script-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta property="og:type" content="website">
-  <title>Vibe Wire — Your media. All connected.</title>
+  <meta property="og:title" content="Vibe Wire — Your media. Your way.">
+  <meta property="og:description" content="Download, play, organize, and edit media in one free Windows app.">
+  <meta property="og:image" content="https://oofitsnathaniel.github.io/vibewire-website/assets/1.7.0/now-playing.png">
+  <link rel="canonical" href="https://oofitsnathaniel.github.io/vibewire-website/">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <title>Vibe Wire — Your media. Your way.</title>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <svg class="svg-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="m10 8 6 4-6 4z"/></symbol>
-    <symbol id="i-library" viewBox="0 0 24 24"><path d="M4 4v16M9 4v16M14 4v16m3-16 4 16M2 20h20"/></symbol>
-    <symbol id="i-clip" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m8 8 12 12M8 16 20 4"/></symbol>
-    <symbol id="i-convert" viewBox="0 0 24 24"><path d="M20 8a8 8 0 0 0-14-3L3 8m0-5v5h5M4 16a8 8 0 0 0 14 3l3-3m0 5v-5h-5"/></symbol>
-    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 10v4m4-7v10m5-14v18m5-14v10m4-7v4"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6zM8 12l3 3 5-6"/></symbol>
-    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h7m5 0h4M4 17h3m5 0h8"/><circle cx="14" cy="7" r="3"/><circle cx="9" cy="17" r="3"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
-    <symbol id="i-windows" viewBox="0 0 24 24"><path d="m3 5 8-1v7H3zm10-1 8-1v8h-8zM3 13h8v7l-8-1zm10 0h8v8l-8-1z"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></symbol>
-  </svg>
-  <header class="site-header">
-    <div class="nav-shell container">
-      <a class="brand" href="#home" aria-label="Vibe Wire home"><img src="assets/brand.png" width="42" height="42" alt=""><span>Vibe Wire<span class="brand-dot">.</span></span></a>
-      <button class="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
-      <nav id="navigation" aria-label="Main navigation"><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#privacy">Privacy</a><a href="#history">Our story</a><a class="nav-cta" href="#downloads">Get Vibe Wire <svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="home">
+    <div class="wrap header-inner">
+      <a href="#home" class="brand"><img src="assets/brand.png" width="36" height="36" alt=""> Vibe Wire</a>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#privacy">Privacy</a>
+        <a class="button quiet" href="#downloads">Download</a>
+      </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1">
-    <section class="hero container" id="home" aria-labelledby="hero-title">
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-heading">
       <div class="hero-copy">
-        <a class="release-link" href="#downloads"><span class="status-dot"></span> 1.7.0 · Choose your installation <svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
-        <h1 id="hero-title">Your media.<br><span>All connected.</span></h1>
-        <p class="hero-description">From the first download to the final cut. Bring your videos and music together in one thoughtful Windows workspace.</p>
-        <div class="hero-actions"><a class="button primary" href="#features">Explore Vibe Wire <svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="button secondary" href="#screenshots">See it in action <svg aria-hidden="true" focusable="false"><use href="#i-play"/></svg></a></div>
-        <p class="platform-note"><svg aria-hidden="true" focusable="false"><use href="#i-windows"/></svg> Windows 10 / 11 · x64 <span aria-hidden="true">/</span> Free Windows installer available</p>
+        <a class="release" href="https://github.com/oofitsnathaniel/vibewire/releases/tag/v1.7.0">Vibe Wire 1.7.0 <span aria-hidden="true">↗</span></a>
+        <h1 id="hero-heading">Your media.<br><span>Your way.</span></h1>
+        <p>Download, play, organize, trim, and convert media in one Windows app. Install everything or pick the tools you use.</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/oofitsnathaniel/vibewire/releases/download/v1.7.0/VibeWire-1.7.0-windows-x64-setup.exe">Download for Windows <span aria-hidden="true">↓</span></a>
+          <a class="button quiet" href="#editions">Compare editions</a>
+        </div>
+        <p class="platform">Free · Windows 10 (1809 or later) and 11 · x64</p>
       </div>
-      <div class="hero-product"><div class="orbit-label"><span class="tiny-square"></span> ONE APP. YOUR ENTIRE MEDIA FLOW.</div><button class="screenshot-button hero-frame" data-image="assets/advanced.png" data-caption="Advanced Mode — real Vibe Wire 0.8.0 Beta interface, with a demonstration destination." aria-label="Enlarge Advanced Mode screenshot"><img src="assets/advanced.png" width="1360" height="880" alt="Vibe Wire Avalonia Advanced Mode with Downloads and a sidebar for playback, clipping, conversion and tasks" fetchpriority="high"></button><div class="product-caption"><span class="caption-line"></span><span>Built around what you want to do next.</span><span class="caption-tag">ACTUAL APP</span></div></div>
+      <figure class="hero-shot">
+        <a href="assets/1.7.0/now-playing.png"><img src="assets/1.7.0/now-playing.png" width="1320" height="864" alt="Vibe Wire Now Playing with the audio Analyzer over album artwork and playback controls" fetchpriority="high"></a>
+        <figcaption>Now Playing in Vibe Wire 1.7.0</figcaption>
+      </figure>
     </section>
-    <div class="workflow-strip container" aria-label="Connected media tools"><span><svg aria-hidden="true" focusable="false"><use href="#i-download"/></svg>Download</span><i aria-hidden="true">↗</i><span><svg aria-hidden="true" focusable="false"><use href="#i-library"/></svg>Organize</span><i aria-hidden="true">↗</i><span><svg aria-hidden="true" focusable="false"><use href="#i-play"/></svg>Play</span><i aria-hidden="true">↗</i><span><svg aria-hidden="true" focusable="false"><use href="#i-clip"/></svg>Create</span><p>Fewer handoffs.<br>More time with your media.</p></div>
-    <section class="section container" id="features" aria-labelledby="features-title">
-      <div class="section-heading"><div><p class="eyebrow">A COMPLETE MEDIA UTILITY</p><h2 id="features-title">One place.<br>More possibilities.</h2></div><p>Downloading is just the beginning. Keep working with your media through shared tools, background tasks and a familiar player.</p></div>
+
+    <section class="section wrap" id="features" aria-labelledby="features-heading">
+      <h2 id="features-heading">From a link to your library</h2>
       <div class="feature-grid">
-        <article class="feature-card download-feature"><div class="feature-card-copy"><span class="icon-box"><svg aria-hidden="true" focusable="false"><use href="#i-download"/></svg></span><p class="mini-label">01 / BRING IT IN</p><h3>Good downloads start<br>with a clear preview.</h3><p>Review the title, creator and duration before downloading. Choose readable video-quality or audio presets, import a batch of links, and keep your queue moving.</p><ul class="inline-features"><li>yt-dlp powered</li><li>Playlist controls</li><li>Subtitles &amp; chapters</li></ul></div><button class="screenshot-button simple-peek" data-image="assets/simple.png" data-caption="Simple Mode — actual 0.8.0 Beta interface. Demonstration destination; no active download." aria-label="Enlarge Simple Mode screenshot"><img src="assets/simple.png" width="960" height="720" loading="lazy" alt="Simple Mode downloader with URL input, quality, destination and preview controls"></button></article>
-        <article class="feature-card player-feature"><span class="icon-box blue"><svg aria-hidden="true" focusable="false"><use href="#i-play"/></svg></span><p class="mini-label">02 / PRESS PLAY</p><h3>A real player.<br>Right where you need it.</h3><p>VLC-powered local playback with seeking, fullscreen, volume, playback speed, audio tracks and subtitle controls.</p><div class="player-illustration" aria-hidden="true"><span class="play-disc">▶</span><span class="player-rule"></span><span class="player-time">YOUR FILES. YOUR PLAYER.</span></div></article>
-        <article class="feature-card"><span class="icon-box blue"><svg aria-hidden="true" focusable="false"><use href="#i-library"/></svg></span><h3>A library with room to grow.</h3><p>Add folders you choose, browse by folder, search your collection and manage playlists. Move from a file to playback, editing or conversion without starting over.</p></article>
-        <article class="feature-card"><span class="icon-box"><svg aria-hidden="true" focusable="false"><use href="#i-clip"/></svg></span><h3>Keep the part that matters.</h3><p>Mark IN and OUT points on a thumbnail timeline. Name, duplicate and reorder multiple clips, preview them, then export separately or merge compatible selections.</p><span class="feature-footnote">Fast stream copy or accurate re-encoding</span></article>
-        <article class="feature-card"><span class="icon-box blue"><svg aria-hidden="true" focusable="false"><use href="#i-convert"/></svg></span><h3>Make it fit your next step.</h3><p>Convert video and audio with FFmpeg presets. Choose format, quality and destination, with progress and cancellation controls. Export MP4, MKV, MP3, WAV, FLAC or M4A.</p></article>
-        <article class="feature-card music-feature"><div><span class="icon-box"><svg aria-hidden="true" focusable="false"><use href="#i-wave"/></svg></span><p class="mini-label">REBUILT IN 0.8.0</p><h3>Let your music<br>take the stage.</h3><p>Eight visualizer styles respond to real audio from the current file. See embedded artwork and track information, or turn visualizers off. No system-wide audio capture.</p><a class="text-link" href="#music">Meet the Music Update <svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div><img src="assets/visualizer-artwork.png" width="740" height="420" loading="lazy" alt="Actual Artwork visualizer rendered with synthetic audio"></article>
-        <article class="feature-card customize-feature"><span class="icon-box"><svg aria-hidden="true" focusable="false"><use href="#i-sliders"/></svg></span><h3>Make yourself at home.</h3><p>Obsidian and Pearl themes, readable branding, integrated window controls, reduced-motion support, remembered preferences and organized Settings. Monitor downloads, conversions and exports in one Task Monitor.</p><div class="palette" aria-label="Navy, violet and blue interface colors"><span></span><span></span><span></span><span></span><span></span></div></article>
+        <article class="card"><h3>Download</h3><p>Preview supported links, pick audio or video quality, and queue batches. Advanced controls cover playlists, subtitles, chapters, and bandwidth.</p></article>
+        <article class="card"><h3>Library &amp; Player</h3><p>Browse folders, albums, artists, and playlists. Play music, video, and photos with a queue, resume points, subtitles, and picture-in-picture for video.</p></article>
+        <article class="card"><h3>Clip &amp; convert</h3><p>Mark precise in and out points on a video timeline, export several selections, or convert audio, video, and images.</p></article>
+        <article class="card"><h3>Visualize &amp; customize</h3><p>Watch Gutter, VS3 Canyon, and Overdrive react to music. Optional components add visualizer video export and live visualizer wallpapers.</p></article>
       </div>
-      <details class="extra-tools"><summary>Extra control when you need it</summary><div><p><b>Download processing:</b> filename presets, chapter and description-timestamp options, subtitle embedding, audio normalization and supported NVIDIA encoding profiles.</p><p><b>Optional workflows:</b> aria2 multi-connection downloading, SponsorBlock removal and local Whisper transcription. Transcription needs an explicit model download first; these integrations have their own compatibility and network requirements.</p></div></details>
     </section>
-    <section class="modes-section" aria-labelledby="modes-title"><div class="container modes-layout"><div class="modes-intro"><p class="eyebrow">TWO MODES. ONE VIBE WIRE.</p><h2 id="modes-title">As simple—or as<br>capable—as you need.</h2><p>Simple opens a compact window; Advanced expands to the full workspace. Each mode remembers its own size while downloads and playback keep going.</p></div><div class="mode-description"><span class="mode-number">S</span><h3>Simple</h3><p>A focused downloader. Paste a link, choose quality and destination, review the preview, and go. The familiar essentials stay in view.</p></div><div class="mode-description"><span class="mode-number blue-text">A</span><h3>Advanced</h3><p>A dynamic workspace for Downloads, Library &amp; Player, Clip Editor, Media Converter and Task Monitor. Show the tool you need, when you need it.</p></div></div></section>
-    <section class="section container" id="screenshots" aria-labelledby="screenshots-title">
-      <div class="section-heading"><div><p class="eyebrow">TAKE A CLOSER LOOK</p><h2 id="screenshots-title">The app, as it is.</h2></div><p>Real interface captures. Demonstration media and destinations keep personal files out of view. Select an image to enlarge it.</p></div>
-      <div class="gallery-tabs" role="group" aria-label="Choose an application screenshot"><button class="gallery-tab active" data-gallery="simple" aria-pressed="true">Simple Mode</button><button class="gallery-tab" data-gallery="advanced" aria-pressed="false">Advanced Mode</button><button class="gallery-tab" data-gallery="converter" aria-pressed="false">Media Converter</button></div>
-      <figure class="gallery-frame"><button class="screenshot-button" id="gallery-open" data-image="assets/simple.png" data-caption="Simple Mode — actual Vibe Wire 0.8.0 Beta. Demonstration destination; no active download." aria-label="Enlarge selected application screenshot"><img id="gallery-image" src="assets/simple.png" width="960" height="720" loading="lazy" alt="Vibe Wire Simple Mode downloader"></button><figcaption><span id="gallery-caption">Simple Mode · Everything you need for your next download.</span><span>0.8.0 BETA</span></figcaption></figure>
+
+    <section class="section gallery-section" id="screenshots" aria-labelledby="gallery-heading">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="gallery-heading">See the app in use</h2>
+          <p>Captured in Vibe Wire 1.7.0 on Windows with demonstration media. Select a screenshot to see it at full size.</p>
+        </div>
+        <div class="gallery">
+          <figure><a href="assets/1.7.0/simple-mode.png"><img src="assets/1.7.0/simple-mode.png" width="800" height="608" alt="Compact Simple Mode with a link field and format and download controls" loading="lazy"></a><figcaption><strong>Simple Mode</strong><span>Paste a link, pick a format, and download.</span></figcaption></figure>
+          <figure><a href="assets/1.7.0/advanced-downloads.png"><img src="assets/1.7.0/advanced-downloads.png" width="1320" height="864" alt="Advanced downloader with batch links, format options, and activity panel" loading="lazy"></a><figcaption><strong>Advanced downloads</strong><span>Manage batches, formats, subtitles, and activity.</span></figcaption></figure>
+          <figure><a href="assets/1.7.0/albums.png"><img src="assets/1.7.0/albums.png" width="1320" height="864" alt="Album covers in the library with the playback bar below" loading="lazy"></a><figcaption><strong>Album browsing</strong><span>Find a record and keep playback controls close.</span></figcaption></figure>
+          <figure><a href="assets/1.7.0/video-player.jpg"><img src="assets/1.7.0/video-player.jpg" width="1320" height="864" alt="Now Playing showing a local demo video" loading="lazy"></a><figcaption><strong>Video player</strong><span>Watch from the library or give video its own view.</span></figcaption></figure>
+          <figure><a href="assets/1.7.0/clip-editor.jpg"><img src="assets/1.7.0/clip-editor.jpg" width="1320" height="864" alt="Clip Editor with a video frame, thumbnail timeline, and a selected range" loading="lazy"></a><figcaption><strong>Clip Editor</strong><span>Preview, trim, and export selected ranges.</span></figcaption></figure>
+          <figure><a href="assets/1.7.0/converter.png"><img src="assets/1.7.0/converter.png" width="1320" height="864" alt="Media Converter with source, output format, quality, and destination controls" loading="lazy"></a><figcaption><strong>Media Converter</strong><span>Choose an output format, adjust quality, and convert.</span></figcaption></figure>
+        </div>
+        <h3 class="gallery-subheading">Themes</h3>
+        <div class="gallery compact">
+          <figure><a href="assets/1.7.0/theme-light.png"><img src="assets/1.7.0/theme-light.png" width="1320" height="864" alt="Album browsing in the Light theme" loading="lazy"></a><figcaption><strong>Light</strong></figcaption></figure>
+          <figure><a href="assets/1.7.0/theme-halloween.png"><img src="assets/1.7.0/theme-halloween.png" width="1320" height="864" alt="Album browsing in the Halloween theme" loading="lazy"></a><figcaption><strong>Halloween</strong></figcaption></figure>
+          <figure><a href="assets/1.7.0/theme-christmas.png"><img src="assets/1.7.0/theme-christmas.png" width="1320" height="864" alt="Album browsing in the Christmas theme" loading="lazy"></a><figcaption><strong>Christmas</strong></figcaption></figure>
+        </div>
+      </div>
     </section>
-    <section class="section container music-section" id="music" aria-labelledby="music-title"><div class="music-heading"><p class="eyebrow">0.8.0 — THE AVALONIA REBUILD</p><h2 id="music-title">A new way to see<br>what you’re hearing.</h2><p>Aurora, Halo, Prism, Silk, Stardust, Analyzer, Artwork and Gutter. Switch styles without restarting playback.</p></div><div class="visualizer-grid">
-      <button class="visualizer-tile screenshot-button" data-image="assets/visualizer-analyzer.png" data-caption="Actual Avalonia visualizer render with synthetic audio."><img src="assets/visualizer-analyzer.png" width="740" height="420" loading="lazy" alt="Analyzer frequency bars"><span>01 <b>Analyzer</b><i aria-hidden="true">↗</i></span></button>
-      <button class="visualizer-tile screenshot-button" data-image="assets/visualizer-silk.png" data-caption="Actual Avalonia visualizer render with synthetic audio."><img src="assets/visualizer-silk.png" width="740" height="420" loading="lazy" alt="Silk waveform"><span>02 <b>Silk</b><i aria-hidden="true">↗</i></span></button>
-      <button class="visualizer-tile screenshot-button" data-image="assets/visualizer-prism.png" data-caption="Actual Avalonia visualizer render with synthetic audio."><img src="assets/visualizer-prism.png" width="740" height="420" loading="lazy" alt="Prism bars"><span>03 <b>Prism</b><i aria-hidden="true">↗</i></span></button>
-      <button class="visualizer-tile screenshot-button" data-image="assets/visualizer-halo.png" data-caption="Actual Avalonia visualizer render with synthetic audio."><img src="assets/visualizer-halo.png" width="740" height="420" loading="lazy" alt="Halo ring visualizer"><span>04 <b>Halo</b><i aria-hidden="true">↗</i></span></button>
-      <button class="visualizer-tile screenshot-button" data-image="assets/visualizer-artwork.png" data-caption="Actual Avalonia visualizer render with synthetic audio."><img src="assets/visualizer-artwork.png" width="740" height="420" loading="lazy" alt="Artwork visualizer"><span>05 <b>Artwork</b><i aria-hidden="true">↗</i></span></button>
-      <button class="visualizer-tile screenshot-button" data-image="assets/visualizer-gutter.png" data-caption="Gutter — actual Avalonia visualizer render with synthetic audio."><img src="assets/visualizer-gutter.png" width="740" height="420" loading="lazy" alt="Gutter ring visualizer"><span>06 <b>Gutter</b><i aria-hidden="true">↗</i></span></button><div class="metadata-note"><span class="small-tag">LOCAL BY DEFAULT</span><h3>The information<br>already in your music.</h3><p>Read embedded tags and artwork locally by default. Choose online matches in the player, or add reviewed MusicBrainz metadata from Preview download. Downloads can save a tagged copy and an optional metadata file.</p></div>
-    </div></section>
-    <section class="privacy-section" id="privacy" aria-labelledby="privacy-title"><div class="container"><div class="privacy-heading"><span class="privacy-emblem"><svg aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span><div><p class="eyebrow">LOCAL FIRST. CLEAR ABOUT THE LIMITS.</p><h2 id="privacy-title">Your media belongs<br>on your terms.</h2></div><p>No Vibe Wire cloud account, telemetry, advertising or automatic crash uploads. Local storage and understandable controls, with clear limits.</p></div><div class="privacy-grid"><article><svg aria-hidden="true" focusable="false"><use href="#i-check"/></svg><h3>Your data stays local.</h3><p>Settings, library records, artwork and playback history are stored on your computer. A folder you choose may separately be synced by Windows or another service.</p></article><article><svg aria-hidden="true" focusable="false"><use href="#i-check"/></svg><h3>Online actions have a purpose.</h3><p>Downloads, metadata previews, explicit dependency updates and enabled online services need connections. Local music tags and visualizers do not.</p></article><article><svg aria-hidden="true" focusable="false"><use href="#i-check"/></svg><h3>Visibility and cleanup.</h3><p>Review optional services and credential access in Settings. Profile imports and backups keep original files available for recovery. No complete packet or connection audit is claimed.</p></article><article><svg aria-hidden="true" focusable="false"><use href="#i-check"/></svg><h3>Credentials deserve care.</h3><p>Browser-cookie workflows require consent. Saved credentials use an encrypted local vault; a passphrase is required to unlock it for a workflow. Keep your passphrase private.</p></article></div><details class="privacy-details"><summary>About this website’s privacy</summary><p>This static website has no analytics, advertisements, tracking pixels, external fonts, embedded players or contact forms. Its images, scripts and styles load from the same host. Clicking the contact address opens your own email app. This website is hosted on GitHub Pages. GitHub may process visitor connection data under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">privacy statement</a>; no claim of anonymous hosting is made.</p></details></div></section>
-    <section class="section container" id="downloads" aria-labelledby="downloads-title"><div class="download-panel"><div><p class="eyebrow">VIBE WIRE FOR WINDOWS</p><h2 id="downloads-title">Download Vibe Wire</h2><p>Get the free Windows installer and choose Complete, Lite, or Modular. Online Setup downloads the components you select. The offline installer contains every option.</p><a class="text-link" href="https://github.com/oofitsnathaniel/vibewire/releases/download/v1.7.0/VibeWire-1.7.0-windows-x64-setup.exe">Download online Setup <svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="text-link" href="https://github.com/oofitsnathaniel/vibewire/releases/download/v1.7.0/VibeWire-1.7.0-windows-x64-offline-setup.exe">Download offline Setup <svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="text-link" href="mailto:vibewire.dev@gmail.com">Have a question? Get in touch <svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div><aside class="requirements" aria-label="Windows system requirements"><span class="small-tag">CURRENT STABLE VERSION</span><p class="version-number">1.7.0 <span>Stable</span></p><dl><div><dt>Operating system</dt><dd>Windows 10 1809+ / 11</dd></div><div><dt>Architecture</dt><dd>64-bit (x64)</dd></div><div><dt>Runtime</dt><dd>Self-contained .NET desktop app</dd></div><div><dt>Network</dt><dd>Required for online Setup</dd></div></dl><p><a href="https://github.com/oofitsnathaniel/vibewire/releases/latest">Release notes and checksums</a></p><p><a href="https://github.com/oofitsnathaniel/vibewire/blob/main/screenshots/installer-components-1.7.0.jpg">Preview the installer</a></p></aside></div></section>
-    <section class="section container history-section" id="history" aria-labelledby="history-title"><div class="section-heading"><div><p class="eyebrow">BUILT ONE THOUGHTFUL STEP AT A TIME</p><h2 id="history-title">From downloader<br>to media companion.</h2></div><p>An independently developed project, shaped through iteration. These are development milestones, not a catalog of available downloads.</p></div><ol class="timeline"><li><span class="timeline-marker"></span><span class="history-version">EARLY DEVELOPMENT</span><div><h3>A clearer way to download.</h3><p>A desktop home for yt-dlp, readable quality presets, metadata previews and bundled media tools. VLC playback, library management, clipping and conversion expanded the workflow.</p></div></li><li><span class="timeline-marker"></span><span class="history-version">0.3.0 BASELINE</span><div><h3>Privacy becomes a design requirement.</h3><p>Local-first storage, a Privacy Center and explicit network controls became core priorities. Later hardening work kept unresolved protected-offline enforcement unavailable.</p></div></li><li><span class="timeline-marker"></span><span class="history-version">0.3.1 BETA</span><div><h3>A workspace that works together.</h3><p>The restored baseline gained refined Simple and Advanced modes, tool workspaces, Settings and Privacy tabs, a fixed task status bar and themed scrollbars.</p></div></li><li><span class="timeline-marker"></span><span class="history-version">0.4.0 BETA</span><div><h3>The Music Update.</h3><p>Five real audio-reactive visualizers, local tags and album artwork, plus opt-in online metadata infrastructure. This established the original music workspace.</p></div></li><li><span class="timeline-marker"></span><span class="history-version">0.7.0 BETA</span><div><h3>Watch together.</h3><p>Optional Syncplay-compatible rooms connect local video playback with explicit connection review.</p></div></li><li><span class="timeline-marker"></span><span class="history-version">0.8.0 BETA</span><div><h3>The Avalonia rebuild.</h3><p>A familiar interface with compact Simple mode, integrated window controls, improved visualizers, format-independent chapter/subtitle handling and reviewed download metadata. Windows beta first; macOS and Linux native validation will follow.</p></div></li><li class="current"><span class="timeline-marker"></span><span class="history-version">0.8.1 BETA <em>CURRENT</em></span><div><h3>Editing and task updates.</h3><p>Preview and edit named clips on one screen. Choose a converter quality preset and output file, and track live download speed and ETA from Task Monitor.</p></div></li></ol><p class="history-note">Patch numbers are for fixes and small polish. Minor versions mark substantial new features. Experimental builds use numbered beta labels; 1.0.0 is reserved for a genuinely ready stable public release.</p></section>
-    <section class="about-section container" id="about" aria-labelledby="about-title"><div><p class="eyebrow">INDEPENDENT BY DESIGN</p><h2 id="about-title">Made for the way<br>you use your media.</h2><p>Vibe Wire brings capable open-source media engines into one approachable Windows application. The goal is practical: fewer disconnected steps between finding media, enjoying it and making something with it.</p><p>Developed independently by oofitsnathaniel. Built on yt-dlp, FFmpeg and VLC, with Deno supporting applicable download workflows. Vibe Wire is not affiliated with those projects or with media websites.</p></div><aside class="contact-card" id="contact"><span class="icon-box"><svg aria-hidden="true" focusable="false"><use href="#i-mail"/></svg></span><h3>Let’s make it better.</h3><p>Feedback, questions, or a detail that needs attention? Send a note to Vibe Wire’s public support address.</p><a href="mailto:vibewire.dev@gmail.com">vibewire.dev@gmail.com <svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><span>No account. No form. Just email.</span></aside></section>
+
+    <section class="section wrap" id="editions" aria-labelledby="editions-heading">
+      <div class="section-heading">
+        <h2 id="editions-heading">Choose what to install</h2>
+        <p>Every edition is free. Setup includes required components automatically and remembers your selections when updating.</p>
+      </div>
+      <div class="edition-grid">
+        <article class="card"><h3>Complete</h3><p>Includes all available workspaces, media tools, visualizers, and optional integrations.</p></article>
+        <article class="card"><h3>Lite</h3><p>Includes Downloads, Media Converter, Library, and Player for everyday use.</p></article>
+        <article class="card"><h3>Modular</h3><p>Choose individual features so the installed app includes the workspaces you want.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap download" id="downloads" aria-labelledby="download-heading">
+      <div class="download-copy">
+        <h2 id="download-heading">Download Vibe Wire</h2>
+        <p>Online Setup is a 2.66 MiB download and fetches the components you choose. The 1.01 GiB offline installer contains all installation choices for use without a connection.</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/oofitsnathaniel/vibewire/releases/download/v1.7.0/VibeWire-1.7.0-windows-x64-setup.exe">Online Setup <span aria-hidden="true">↓</span></a>
+          <a class="button quiet" href="https://github.com/oofitsnathaniel/vibewire/releases/download/v1.7.0/VibeWire-1.7.0-windows-x64-offline-setup.exe">Offline Setup</a>
+        </div>
+        <ul class="inline-links">
+          <li><a href="https://github.com/oofitsnathaniel/vibewire/releases/latest">Release notes and checksums</a></li>
+          <li><a href="https://github.com/oofitsnathaniel/vibewire/blob/main/RELEASING.md#release-files">Which file should I download?</a></li>
+        </ul>
+        <p class="platform">Windows 10 (1809 or later) and Windows 11 · x64</p>
+      </div>
+      <figure class="installer-shot"><a href="assets/1.7.0/installer-components.jpg"><img src="assets/1.7.0/installer-components.jpg" width="554" height="486" alt="Windows Setup showing the Complete Edition selector and optional components" loading="lazy"></a><figcaption>The 1.7.0 installer’s edition selector</figcaption></figure>
+    </section>
+
+    <section class="section wrap privacy" id="privacy" aria-labelledby="privacy-heading">
+      <div>
+        <h2 id="privacy-heading">Your library stays local</h2>
+        <p>Vibe Wire stores settings, playlists, and library data on your device. Online features such as downloads, updates, and enabled metadata lookups connect to the services they need.</p>
+        <a class="text-link" href="https://github.com/oofitsnathaniel/vibewire/blob/main/PRIVACY.md">Read the privacy and security details <span aria-hidden="true">↗</span></a>
+      </div>
+      <ul class="privacy-list">
+        <li><strong>Verified updates</strong><span>In-app updates check the publisher signature and installer SHA-256. The installer does not carry a Windows Authenticode signature.</span></li>
+        <li><strong>Voluntary bug reports</strong><span>Local crash records help with troubleshooting. Send a report from the app when you choose to share it.</span></li>
+        <li><strong>Tool approval</strong><span>Manage tools such as yt-dlp and FFmpeg in Settings for downloading, converting, and other tool-assisted actions.</span></li>
+      </ul>
+    </section>
+
+    <section class="wrap support" aria-labelledby="support-heading">
+      <div><h2 id="support-heading">Support Vibe Wire</h2><p>If the app is useful to you, you can help fund its development on Ko-fi.</p></div>
+      <a class="button quiet" href="https://ko-fi.com/vibewire" rel="noopener noreferrer">Support on Ko-fi <span aria-hidden="true">↗</span></a>
+    </section>
   </main>
-  <footer class="site-footer container"><a class="brand" href="#home"><img src="assets/brand.png" width="32" height="32" loading="lazy" alt=""><span>Vibe Wire<span class="brand-dot">.</span></span></a><p>Download. Organize. Play. Create.</p><div><a href="#privacy">Privacy</a><a href="#about">About</a><a href="mailto:vibewire.dev@gmail.com">Contact</a></div><p class="footer-credit">© 2026 Vibe Wire · vibe coded by oofitsnathaniel</p></footer>
-  <dialog class="lightbox" aria-labelledby="lightbox-caption"><div class="lightbox-top"><p id="lightbox-caption"></p><button class="lightbox-close" aria-label="Close enlarged screenshot">Close <span aria-hidden="true">×</span></button></div><img id="lightbox-image" alt=""></dialog>
+  <footer class="wrap footer">
+    <a class="brand" href="#home"><img src="assets/brand.png" width="30" height="30" alt=""> Vibe Wire</a>
+    <nav aria-label="Project links">
+      <a href="https://github.com/oofitsnathaniel/vibewire">GitHub</a>
+      <a href="https://github.com/oofitsnathaniel/vibewire/releases">Release history</a>
+      <a href="https://github.com/oofitsnathaniel/vibewire/blob/main/THIRD-PARTY-NOTICES.md">Licensing</a>
+      <a href="mailto:vibewire.dev@gmail.com">Contact</a>
+    </nav>
+  </footer>
 </body>
 </html>
-

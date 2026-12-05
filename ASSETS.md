@@ -1,21 +1,8 @@
 # Website asset provenance
 
-- **Vibe Wire brand mark and favicon:** artwork supplied for the application by
-  the project owner and reused for its official website with the owner's request.
-  No claim is made that this brand artwork is CC0 or licensed for unrelated reuse.
-- **Simple Mode, Advanced Mode and Media Converter screenshots:** captured from
-  the actual Vibe Wire 0.8.0 Avalonia Beta application in an isolated demonstration profile.
-  The visible `C:\Media\Downloads` destinations are demonstration text. No personal media,
-  browser cookies, credentials or production configuration appear in these captures.
-- **Current music visualizer screenshots:** actual Avalonia renders driven by
-  synthetic frequency samples. Legacy captures remain as historical assets. The track
-  and artist labels are test data, not a commercial recording or endorsement.
-- **Interface symbols on the website:** inline SVG paths written for this site.
-  The abstract playback line is decorative; it is not a simulated application view.
+- **Brand mark and favicon.** The project owner supplied this artwork for Vibe Wire and its official site.
+- **1.7.0 application screenshots.** Captured from the released Complete Edition on Windows in an isolated profile with the project’s existing demonstration audio, artwork, and video. Visible file names and drive paths refer to demonstration files.
+- **1.7.0 installer screenshot.** Captured from the production Windows setup wizard on the edition selection page.
+- **Historical assets.** Earlier screenshots remain at their existing paths for references from previous documentation. The current page uses the 1.7.0 captures.
 
-No movie, television, game, commercial album artwork, externally hosted image,
-stock photograph or remote font is distributed with this website. The logo and
-screenshots do not make the application source, bundled engines or their licenses
-part of this repository. Third-party project names identify integrations only.
-
-Current screenshots reviewed November 10, 2026. Contact: vibewire.dev@gmail.com.
+The screenshots depict the real interface. Vibe Wire’s branding and the depicted third-party integrations retain their respective ownership and licensing.
